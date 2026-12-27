@@ -4,6 +4,12 @@
 
 **不是只写一段提示词**：附带可运行的 Python 分析器、草稿比对和复用提示词生成器。默认完全离线。
 
+![Style Brain · 01 / Creator tools](.github/overview.svg)
+
+**先看分析结果**　先看三篇样稿生成的风格报告，再打开草稿检查。对照「旨在」和「赋能」两处提示，判断哪些该保留。
+
+[风格手册](docs/sample-style-guide.md) · [草稿检查](docs/sample-draft-check.md)
+
 ## Windows 10 快速体验
 
 1. 安装 Python 3.10+；下载 ZIP 解压。
@@ -31,4 +37,8 @@ python -m unittest discover -s tests -v
 
 **Grok Bot 使用**：把手册正文发给 Bot，要求按它写一篇测试稿，满意后在 Bot 内保存为 Skill。能否直接执行 Python 取决于 Bot 的运行环境；不要默认 GitHub 仓库代码已经在云端安装。
 
-开源协议：MIT · 作者：[@0xMulight](https://github.com/0xMulight)
+开源协议：MIT · 作者：[@HeyMulight](https://github.com/HeyMulight)
+
+---
+
+**创作者工具**　[选题库](https://github.com/HeyMulight/creator-idea-vault) · [脚本教练](https://github.com/HeyMulight/creator-script-coach) · [视频制作](https://github.com/HeyMulight/creator-video-studio) · [数据复盘](https://github.com/HeyMulight/creator-growth-analyst)
